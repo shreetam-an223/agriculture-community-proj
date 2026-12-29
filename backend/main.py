@@ -227,12 +227,12 @@ async def parse_soil_card(file: UploadFile = File(...)):
 
     extracted = {}
     patterns = {
-        "ph": r"(?:pH|soil\s*ph)\s*[:=\-]?\s*(\d+(?:\.\d+)?)",
-        "n": r"(?:Nitrogen|Avail\.?\s*N|\bN\b)\s*[:=\-]?\s*(\d+(?:\.\d+)?)",
-        "p": r"(?:Phosphorus|Avail\.?\s*P|\bP\b)\s*[:=\-]?\s*(\d+(?:\.\d+)?)",
-        "k": r"(?:Potassium|Avail\.?\s*K|\bK\b)\s*[:=\-]?\s*(\d+(?:\.\d+)?)",
-        "organic_carbon": r"(?:Organic\s*Carbon|\bOC\b)\s*[:=\-]?\s*(\d+(?:\.\d+)?)",
-        "electrical_conductivity": r"(?:Electrical\s*Conductivity|\bEC\b)\s*[:=\-]?\s*(\d+(?:\.\d+)?)",
+        "ph": r"(?:pH|soil\s*ph)\s*[:=\-,]?\s*(\d+(?:\.\d+)?)",
+        "n": r"(?:Nitrogen|Avail\.?\s*N|\bN\b)\s*[:=\-,]?\s*(\d+(?:\.\d+)?)",
+        "p": r"(?:Phosphorus|Avail\.?\s*P|\bP\b)\s*[:=\-,]?\s*(\d+(?:\.\d+)?)",
+        "k": r"(?:Potassium|Avail\.?\s*K|\bK\b)\s*[:=\-,]?\s*(\d+(?:\.\d+)?)",
+        "organic_carbon": r"(?:Organic\s*Carbon|\bOC\b)\s*[:=\-,]?\s*(\d+(?:\.\d+)?)",
+        "electrical_conductivity": r"(?:Electrical\s*Conductivity|\bEC\b)\s*[:=\-,]?\s*(\d+(?:\.\d+)?)",
     }
     for key, pattern in patterns.items():
         match = re.search(pattern, text, re.IGNORECASE)

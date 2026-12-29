@@ -1,0 +1,13 @@
+SOIL HEALTH CARD - NORTH KARNATAKA AGRI LAB
+Farmer Sample ID: KA-DWD-2026-203
+District: Dharwad | Crop Planned: Cotton
+
+--- Soil Test Parameters ---
+Soil pH: 8.1
+Nitrogen: 60 kg/ha
+Phosphorus: 40 kg/ha
+Potassium: 145 kg/ha
+Organic Carbon: 0.45 %
+Electrical Conductivity: 1.35 dS/m
+
+Lab Remarks: Slightly alkaline & mildly saline black soil; Nitrogen deficient.

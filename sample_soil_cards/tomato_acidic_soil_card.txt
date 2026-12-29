@@ -1,0 +1,13 @@
+SOIL HEALTH CARD - KARNATAKA KRISHI VIGYAN KENDRA
+Farmer Sample ID: KA-BLR-2026-014
+District: Bengaluru Rural | Crop Planned: Tomato
+
+--- Soil Test Parameters ---
+Soil pH: 5.3
+Nitrogen: 68 kg/ha
+Phosphorus: 32 kg/ha
+Potassium: 54 kg/ha
+Organic Carbon: 0.38 %
+Electrical Conductivity: 0.42 dS/m
+
+Lab Remarks: Moderately acidic red loamy soil with low Nitrogen and low Organic Carbon.

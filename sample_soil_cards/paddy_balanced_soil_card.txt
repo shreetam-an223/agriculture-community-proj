@@ -1,0 +1,13 @@
+SOIL HEALTH CARD - CAUVERY BASIN LAB
+Farmer Sample ID: KA-MND-2026-089
+District: Mandya | Crop Planned: Paddy (Rice)
+
+--- Soil Test Parameters ---
+Soil pH: 6.4
+Nitrogen: 105 kg/ha
+Phosphorus: 52 kg/ha
+Potassium: 55 kg/ha
+Organic Carbon: 0.68 %
+Electrical Conductivity: 0.55 dS/m
+
+Lab Remarks: Well-balanced alluvial paddy soil within optimal pH and NPK range.
