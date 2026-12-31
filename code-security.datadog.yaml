@@ -1,0 +1,9 @@
+schema-version: v1.0
+sast:
+  use-rulesets:
+    - python-best-practices
+    - python-code-style
+    - python-django
+    - python-flask
+    - python-pandas
+    - python-security
